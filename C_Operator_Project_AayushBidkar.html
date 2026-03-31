@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C Operator Project by Aayush Bidkar</title>
+
+<style>
+/* ----------- GLOBAL DARK CYBER THEME ----------- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #020b15;
+    color: #e8f4ff;
+}
+
+/* Neon Text Glow */
+h1, h2 {
+    color: #4db8ff;
+    text-shadow: 0 0 10px #1e90ff, 0 0 20px #1e90ff;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px;
+    background: #000814;
+    border-bottom: 2px solid #1e90ff;
+    animation: headerGlow 3s infinite alternate;
+}
+
+@keyframes headerGlow {
+    from { box-shadow: 0 0 10px #1e90ff; }
+    to { box-shadow: 0 0 30px #339cff; }
+}
+
+/* Navbar */
+nav {
+    text-align: center;
+    padding: 12px;
+    background: #001223;
+}
+
+nav a {
+    margin: 0 18px;
+    color: #9cd6ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px #4db8ff, 0 0 20px #1e90ff;
+}
+
+/* Container Cards */
+.container {
+    width: 90%;
+    margin: 25px auto;
+    padding: 20px;
+    background: #001a33;
+    border-radius: 10px;
+    border-left: 4px solid #1e90ff;
+    box-shadow: 0 0 15px #004a80;
+    animation: fadeInUp 1.2s ease;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Inner Cards */
+.card {
+    background: #002244;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.4s;
+    border: 1px solid #004a80;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #1e90ff;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    background: #000814;
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #1e90ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>C Operator Project by Aayush Bidkar</h1>
+</header>
+
+<nav>
+    <a href="#arth">Arithmetic</a>
+    <a href="#logic">Logical</a>
+    <a href="#rel">Relational</a>
+    <a href="#bit">Bitwise</a>
+    <a href="#cond">Conditional</a>
+    <a href="#about">About</a>
+</nav>
+
+<!-- ------------------ ARITHMETIC --------------------- -->
+<div class="container" id="arth">
+    <h2>Arithmetic Operators</h2>
+    <div class="card">
+        <p>Arithmetic operators perform mathematical operations.</p>
+        <ul>
+            <li>+ : Addition</li>
+            <li>- : Subtraction</li>
+            <li>* : Multiplication</li>
+            <li>/ : Division</li>
+            <li>% : Modulus</li>
+        </ul>
+
+        <h3>Example:</h3>
+        <pre style="color:#9cd6ff;">
+#include <stdio.h>
+int main() {
+    int a = 10, b = 3;
+    printf("Sum = %d", a + b);
+    return 0;
+}
+        </pre>
+    </div>
+</div>
+
+<!-- ------------------ LOGICAL --------------------- -->
+<div class="container" id="logic">
+    <h2>Logical Operators</h2>
+    <div class="card">
+        <p>Logical operators combine conditions.</p>
+        <ul>
+            <li>&& : AND</li>
+            <li>|| : OR</li>
+            <li>! : NOT</li>
+        </ul>
+
+        <h3>Example:</h3>
+        <pre style="color:#9cd6ff;">
+if (age >= 18 && citizen == 1) {
+    printf("Eligible to vote");
+}
+        </pre>
+    </div>
+</div>
+
+<!-- ------------------ RELATIONAL --------------------- -->
+<div class="container" id="rel">
+    <h2>Relational Operators</h2>
+    <div class="card">
+        <p>Used to compare two values.</p>
+        <ul>
+            <li>== : Equal to</li>
+            <li>!= : Not equal to</li>
+            <li>> : Greater than</li>
+            <li>< : Less than</li>
+            <li>>= : Greater or equal</li>
+            <li><= : Less or equal</li>
+        </ul>
+
+        <h3>Example:</h3>
+        <pre style="color:#9cd6ff;">
+if (a > b) {
+    printf("A is larger");
+}
+        </pre>
+    </div>
+</div>
+
+<!-- ------------------ BITWISE --------------------- -->
+<div class="container" id="bit">
+    <h2>Bitwise Operators</h2>
+    <div class="card">
+        <p>Operate on individual bits.</p>
+        <ul>
+            <li>& : AND</li>
+            <li>| : OR</li>
+            <li>^ : XOR</li>
+            <li>~ : NOT</li>
+            <li><< : Left Shift</li>
+            <li>>> : Right Shift</li>
+        </ul>
+
+        <h3>Example:</h3>
+        <pre style="color:#9cd6ff;">
+int x = 5 << 1; // 5 becomes 10
+        </pre>
+    </div>
+</div>
+
+<!-- ------------------ CONDITIONAL --------------------- -->
+<div class="container" id="cond">
+    <h2>Conditional Operator</h2>
+    <div class="card">
+        <p>A shorthand for if-else.</p>
+        <p>Syntax: condition ? value1 : value2</p>
+
+        <h3>Example:</h3>
+        <pre style="color:#9cd6ff;">
+result = (a > b) ? a : b;
+        </pre>
+    </div>
+</div>
+
+<!-- ------------------ ABOUT --------------------- -->
+<div class="container" id="about">
+    <h2>About</h2>
+    <p>This cyber-theme project was created by <b>Aayush Bidkar</b> for understanding operators in C.</p>
+</div>
+
+<footer>
+    <p>© 2026 Aayush Bidkar | Cyber C Operators Project</p>
+</footer>
+
+</body>
+</html>
